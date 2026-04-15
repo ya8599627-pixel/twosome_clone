@@ -1,0 +1,23 @@
+{
+  "name": "twosome-clone-coding",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ya8599627-pixel/twosome_clone#readme",
+  "bugs": {
+    "url": "https://github.com/ya8599627-pixel/twosome_clone/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ya8599627-pixel/twosome_clone.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

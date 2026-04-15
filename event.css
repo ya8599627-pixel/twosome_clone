@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "애플 SD 산돌고딕 Neo", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background: #f5f5f5;
+  color: #111111;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.app {
+  max-width: 430px;
+  margin: 0 auto;
+  background: #ffffff;
+  min-height: 100vh;
+  padding-top: 104px;
+}
+
+/* 헤더 */
+
+.event-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  height: 56px;
+  background: #ffffff;
+  border-bottom: 1px solid #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.event-count {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 28px 18px 0px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 590;
+  color: #222222;
+}
+
+.header-left {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 16px;
+}
+
+.header-btn {
+  font-size: 22px;
+  color: #111111;
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 상단 탭 */
+
+.event-top-tabs {
+  position: fixed;
+  top: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  height: 48px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  z-index: 99;
+}
+
+.event-tab {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  color: #777777;
+  border-bottom: 2px solid transparent;
+}
+
+.event-tab.active {
+  color: #111111;
+  font-weight: 700;
+  border-bottom-color: #111111;
+}
+
+/* 본문 */
+
+.event-main {
+  background: #ffffff;
+  padding: 17px 12px 24px;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 30px;
+}
+
+.event-card {
+  background: #ffffff;
+  padding: 0 8px 20px;
+}
+
+.event-image-box {
+  position: relative;
+}
+
+.event-image {
+  width: 100%;
+}
+
+.event-badge {
+  position: absolute;
+  top: 4px;
+  left: -5px;
+  background: #dc0808;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  z-index: 2;
+}
+
+.event-text-box {
+  padding: 18px 4px 0px;
+}
+
+.event-title {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.event-date {
+  font-size: 12px;
+  color: #919191;
+  font-weight: 450;
+}
+
+.event-link {
+  display: block;
+}
